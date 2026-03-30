@@ -1,16 +1,23 @@
-## Hi there 👋
+# Leonardo Ramos, MBA | PhD Researcher (Applicant)
 
-<!--
-**leoxnunes/leoxnunes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 📊 Research Focus
+**Institutional Credibility & Policy Volatility in Emerging Markets.** I study **"Strategic Plasticity"**—the organizational capability of firms to maintain flexible, reversible investment structures to survive regulatory instability in the Southern Cone.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Research Stack
+* **Language:** R (Applied Econometrics & Data Visualization)
+* **Key Libraries:** `tidyverse` | `fixest` | `ggrepel` | `ggpmisc`
+* **Data Sources:** World Bank WDI | Penn World Table | Institutional Quality Indices
+
+---
+
+### 🎓 Academic Background
+* **MBA** | Brennan School of Business, Dominican University (USA)
+* **BA International Relations** | UANL (Mexico)
+* **ORCID:** [0009-0001-9090-7786](https://orcid.org/0009-0001-9090-7786)
+
+---
+
+### 📂 Featured Project
+👉 **[Policy Volatility Analysis](https://github.com/leoxnunes/policy-volatility-analysis)**: Quantitative mapping of the "Volatility Trap" in Latin America.
